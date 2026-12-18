@@ -1,8 +1,0 @@
-# ML and AI testing
-
-- **Data and preprocessing.** Use small synthetic fixtures with representative schemas, types, missing fields or values, and invalid records. Assert the specified handling and feature transformations. For a split or leakage scenario, assert group or time separation and that fitted preprocessing state uses only training inputs.
-- **Models.** Use a lightweight model or local fixture artifact for initialization, loading and basic inference. Assert required tensor shapes, dtypes, valid ranges or finite values, and serialization round trips when planned. Control seeds where relevant and justify numerical tolerances from the expected result or documented precision. Avoid accuracy and reproducibility claims beyond the check.
-- **Pipelines.** Exercise the planned boundary from ingestion to processed features or predictions. Check component contracts, invalid-input handling, and relevant failure propagation. Exercise training interfaces with tiny fixtures or suitable doubles when the plan calls for it, with long-running workloads outside routine verification.
-- **LLM applications and agents.** Use deterministic provider responses at the provider boundary to exercise the real prompt builder, parser, state handling and retry code. Check required schema fields, meaningful prompt inputs, tool names and arguments, handling of tool failures, retries or timeouts, and resulting application state. Control clocks and delays where practical. Use structural or behavioral assertions for nondeterministic text, with exact text comparisons reserved for guaranteed values.
-
-Use offline or isolated test dependencies. Expensive training, large datasets, paid calls and broad model benchmarks require explicit authorization.

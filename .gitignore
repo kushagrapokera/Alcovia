@@ -13,3 +13,6 @@ htmlcov/
 *.log
 actions_log.jsonl
 .tasks/
+/.opencode/
+/AGENTS.md
+/opencode.jsonc
